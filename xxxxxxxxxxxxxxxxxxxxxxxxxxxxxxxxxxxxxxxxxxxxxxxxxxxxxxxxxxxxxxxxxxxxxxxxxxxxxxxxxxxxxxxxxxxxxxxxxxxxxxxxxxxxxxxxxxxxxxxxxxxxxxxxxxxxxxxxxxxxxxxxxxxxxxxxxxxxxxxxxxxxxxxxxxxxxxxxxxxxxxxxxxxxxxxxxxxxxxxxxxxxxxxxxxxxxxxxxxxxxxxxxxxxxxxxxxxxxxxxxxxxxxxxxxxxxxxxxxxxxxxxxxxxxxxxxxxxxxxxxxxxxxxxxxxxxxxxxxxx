@@ -1,0 +1,9 @@
+local Lighting = game:GetService("Lighting")
+
+-- 1. Darken the Environment & Lighting
+Lighting.Brightness = .98
+Lighting.OutdoorAmbient = Color3.fromRGB(0, 0, 0)
+Lighting.Ambient = Color3.fromRGB(50, 50, 50)
+Lighting.GlobalShadows = false
+Lighting.EnvironmentDiffuseScale = 0
+Lighting.EnvironmentSpecularScale = 0
